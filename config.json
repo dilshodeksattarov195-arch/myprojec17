@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "authfave",
+        "uuid": 170408,
+        "checksum": "2kqbn8"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
